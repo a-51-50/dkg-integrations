@@ -16,7 +16,7 @@
     "contact": "Telegram: @a_51_50 | Co-maintainers: @brxtrac, @dreddster"
   },
   "repo": "https://github.com/OpenDKG/Axiom",
-  "commit": "a5d3b841d6369d19a4ab3f3f4a8690c48006ad74",
+  "commit": "8b230ef8713ccc5e4c02883cec63b43b4cd07d96",
   "license": "GPL-3.0-or-later",
   "requiresDkgNodeVersion": ">=10.1.2",
   "memoryLayers": [
@@ -45,7 +45,7 @@
   "install": {
     "kind": "manual",
     "docsUrl": "https://github.com/OpenDKG/Axiom/blob/main/DESIGN.md",
-    "oneLiner": "Install Axiom v1.8.9 for Windows, Linux, or macOS from https://github.com/OpenDKG/Axiom/releases (works out of the box with Cloud ThreatShield Thin Relay, and connects to a local DKG v10.1.2+ Edge Node for WM/SWM)."
+    "oneLiner": "Install Axiom v2.1.3 for Windows, Linux, or macOS from https://github.com/OpenDKG/Axiom/releases (works out of the box with Cloud ThreatShield Thin Relay, headless CLI & AI Security Gateway, and connects to a local DKG v10.1.2+ Edge Node for WM/SWM)."
   },
   "security": {
     "networkEgress": [
@@ -64,7 +64,7 @@
     "credentialsHandled": [
       "Optional operator AI provider API key (OS credential store)"
     ],
-    "notes": "Local DKG HTTP client rejects non-loopback URIs. User home paths, Bearer/API tokens, and PEM keys are redacted before RDF quad generation. All WM writes and SWM shares are explicitly opt-in and execute zero on-chain Verifiable Memory writes. Cloud ThreatShield resolves 99.9% of clean lookups locally in ~0.01 ms via an in-memory 314 KB SHA-256 verified Bloom filter, fails open offline, separates security threats from Privacy Dashboard ads/trackers, and never auto-deletes files (Safe Quarantine Vault is strictly user-initiated and blocks protected OS/Axiom directories)."
+    "notes": "Local DKG HTTP client rejects non-loopback URIs. User home paths, Bearer/API tokens, and PEM/PGP/PuTTY private keys are redacted before RDF quad generation. All WM writes and SWM shares are explicitly opt-in and execute zero on-chain Verifiable Memory writes. Cloud ThreatShield resolves 99.9% of clean lookups locally in ~0.01 ms via an in-memory ~320 KB SHA-256 verified Bloom filter, enforces a 3-node quorum on community flags, fails open offline, separates security threats from Privacy Dashboard ads/trackers, blocks symlink/reparse targets in Safe Quarantine Vault, and disables auto-redirects (SSRF protection) in axiom gateway. Full December 2026 black-box + swarm audit remediation log is published in docs/PENTESTING.md."
   },
   "trustTier": "community",
   "designBrief": "https://github.com/OpenDKG/Axiom/blob/main/DESIGN.md",
