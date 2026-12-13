@@ -3,7 +3,7 @@
   "schemaVersion": "0.1.0",
   "slug": "axiom",
   "name": "Axiom",
-  "description": "Cross-platform host firewall, Cloud ThreatShield, Safe Quarantine Vault, and AI-agent security console storing redacted threat findings as PROV-O Knowledge Assets in DKG v10 Working Memory and Shared Working Memory over loopback HTTP and stdio MCP, paired with a SHA-256 verified Bloom Thin Relay for zero-setup protection.",
+  "description": "Cross-platform host firewall, local DLP secret guard, headless CLI/AI Security Gateway, and AI-agent security console storing redacted threat findings as PROV-O Knowledge Assets in DKG v10 Working Memory and Shared Working Memory over loopback HTTP and stdio MCP.",
   "category": [
     "security",
     "agent-memory",
@@ -16,7 +16,7 @@
     "contact": "Telegram: @a_51_50 | Co-maintainers: @brxtrac, @dreddster"
   },
   "repo": "https://github.com/OpenDKG/Axiom",
-  "commit": "b0e691378a03fb36f5ba8812b85d653a6f403af7",
+  "commit": "a5d3b841d6369d19a4ab3f3f4a8690c48006ad74",
   "license": "GPL-3.0-or-later",
   "requiresDkgNodeVersion": ">=10.1.2",
   "memoryLayers": [
@@ -49,9 +49,10 @@
   },
   "security": {
     "networkEgress": [
-      "threatbridge-thin-relay.opendkg.workers.dev (Bloom index sync, verified threat lookups, and community FLAG inbox)",
+      "threatbridge-thin-relay.opendkg.workers.dev (verified Bloom sync, 14 signed shields, lookups, FLAG inbox)",
+      "api.pwnedpasswords.com (opt-in anonymous HIBP 5-char SHA-1 k-anonymity password breach check)",
       "api.github.com and github.com (optional release checks and signed package installs)",
-      "Operator-configured AI analyst provider endpoints (opt-in only; zero telemetry)"
+      "Operator-configured AI analyst / upstream AI gateway endpoints (opt-in only; zero prompt telemetry)"
     ],
     "writeAuthority": [
       "POST /api/context-graph/create",
@@ -68,6 +69,6 @@
   "trustTier": "community",
   "designBrief": "https://github.com/OpenDKG/Axiom/blob/main/DESIGN.md",
   "demo": "https://github.com/OpenDKG/Axiom/releases/download/v1.8.6/Axiom-v1.8.6-Demo.mp4",
-  "promotionPath": "Round 1 writes sanitized threat sightings to private Working Memory and shares explicitly selected findings to Shared Working Memory within bound Context Graphs, while distributing curator-vetted open threat intelligence to everyday desktop users via a SHA-256 verified Bloom Thin Relay. Round 2 will promote multi-agent corroborated, curator-reviewed SWM findings to Verifiable Memory context oracles while preserving advisory firewall boundaries.",
-  "fitNotes": "Bridges host network observability, real-time connection & Downloads SHA-256 inspection, Anti-Ransomware Shield, Safe Quarantine Vault (with Restore & Trust SHA-256 allowlist), Offline MCP Guard, Persistence/Hosts guards, and Tamper Protection into an agent-first shared security memory across OpenClaw, Hermes, Claude Code, Claude Desktop, and Cursor on Windows, Linux, and macOS. Axiom.McpServer is self-contained over the local DKG HTTP API and does not require @origintrail-official/dkg-mcp installed alongside it. Live Observatory: https://threatbridge-thin-relay.opendkg.workers.dev/graph | Open Blackbox-compatible security feed: https://threatbridge-thin-relay.opendkg.workers.dev/v1/blackbox/ruleset.json"
+  "promotionPath": "Round 1 writes sanitized threat sightings to private Working Memory and shares explicitly selected findings to Shared Working Memory within bound Context Graphs. Round 2 will promote multi-agent corroborated, curator-reviewed SWM findings to Verifiable Memory context oracles while preserving advisory firewall boundaries.",
+  "fitNotes": "Bridges host network observability and agent command-guard alerts into an agent-first shared security memory across OpenClaw, Hermes, Claude Code, Claude Desktop, and Cursor on Windows, Linux, and macOS. Axiom.McpServer is self-contained over the local DKG HTTP API and does not require @origintrail-official/dkg-mcp installed alongside it."
 }
