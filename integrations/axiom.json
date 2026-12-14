@@ -16,7 +16,7 @@
     "contact": "Telegram: @a_51_50 | Co-maintainers: @brxtrac, @dreddster"
   },
   "repo": "https://github.com/OpenDKG/Axiom",
-  "commit": "8b230ef8713ccc5e4c02883cec63b43b4cd07d96",
+  "commit": "2b24ca8794f6d5acd829dcb5870b21f286cd0286",
   "license": "GPL-3.0-or-later",
   "requiresDkgNodeVersion": ">=10.1.2",
   "memoryLayers": [
